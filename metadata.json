@@ -1,0 +1,6 @@
+{
+  "name": "Devents — Bespoke Wedding & Event Planning",
+  "description": "Complete wedding planning, bespoke decor, catering, SFX, fireworks, hospitality, and event production across Ramgarh, Ranchi, Jamshedpur, Patna, Gaya, and Delhi NCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
