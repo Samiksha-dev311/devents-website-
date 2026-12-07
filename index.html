@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,16 +15,1753 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" href="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body class="bg-[#050505] text-[#FAF6EE] antialiased selection:bg-[#FFD700] selection:text-[#050505]">
-    <div id="root"></div>
-    <script type="module" src="./src/main.tsx"></script>
+  <body>
+    <!-- ==================== HEADER ==================== -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#top" aria-label="Devents home" class="logo-lockup">
+          <img
+            src="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+            alt="Devents Official Logo"
+            class="logo-img logo-img--sm"
+          />
+        </a>
+
+        <nav aria-label="Primary Navigation" class="header-nav">
+          <a href="#portfolio" class="group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>Portfolio</span>
+                <span class="rolling-link-clone" aria-hidden="true">Portfolio</span>
+              </span>
+            </span>
+          </a>
+          <a href="#about" class="group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>About</span>
+                <span class="rolling-link-clone" aria-hidden="true">About</span>
+              </span>
+            </span>
+          </a>
+          <a href="#services" class="group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>Services</span>
+                <span class="rolling-link-clone" aria-hidden="true">Services</span>
+              </span>
+            </span>
+          </a>
+          <a href="#testimonials" class="group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>Reviews</span>
+                <span class="rolling-link-clone" aria-hidden="true">Reviews</span>
+              </span>
+            </span>
+          </a>
+          <a href="#locations" class="group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>Locations</span>
+                <span class="rolling-link-clone" aria-hidden="true">Locations</span>
+              </span>
+            </span>
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#quote" class="btn btn-gold btn-gold--sm header-cta group">
+            <span class="rolling-link-text">
+              <span class="rolling-link-inner">
+                <span>Get a Custom Quote</span>
+                <span class="rolling-link-clone" aria-hidden="true">Get a Custom Quote</span>
+              </span>
+            </span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          >
+            <svg
+              id="menu-icon-open"
+              class="icon--md"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg
+              id="menu-icon-close"
+              class="icon--md"
+              style="display: none"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div
+      id="mobile-drawer"
+      class="mobile-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile Menu"
+      hidden
+    >
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#locations">Locations</a>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <a href="#quote" class="btn btn-gold">Get a Custom Quote</a>
+        <div class="mobile-drawer-meta">
+          <span>+91 6205198245</span>
+          <span>Ramgarh · Ranchi · Delhi NCR</span>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section id="top" class="hero-section">
+        <div id="hero-bg" class="hero-bg">
+          <img
+            src="./assets/images/hero_wedding_mandap_1796633815970.jpg"
+            alt="Twilight Indian wedding mandap courtyard crafted by Devents with ivory drapery, marigold florals, crystal chandeliers, and cold-spark fountains"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-scrim-1"></div>
+          <div class="hero-scrim-2"></div>
+        </div>
+
+        <div id="hero-top" class="hero-top">
+          <div class="container hero-grid">
+            <div class="hero-caption-col">
+              <h1 class="hero-title text-balance">
+                Between quiet elegance and grand spectacle, a celebration unfolds where families arrive, breathe, and cherish every ritual.
+              </h1>
+            </div>
+
+            <div class="hero-actions-col">
+              <p class="hero-subcopy">
+                Complete wedding &amp; event planning from Bazartand, Ramgarh Cantonment — crafting bespoke décor, catering, SFX, fireworks, and hospitality across Jharkhand, Bihar &amp; Delhi NCR.
+              </p>
+
+              <div class="hero-cta-row">
+                <a
+                  href="https://wa.me/916205198245?text=Hello%20Devents%2C%20I%20would%20like%20to%20get%20a%20custom%20quote%20for%20an%20upcoming%20event."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-gold"
+                >
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                  </svg>
+                  <span>Get a Custom Quote</span>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" />
+                  </svg>
+                </a>
+
+                <a href="tel:+916205198245" class="btn btn-outline-light">
+                  <svg
+                    class="icon"
+                    style="color: #ffd700"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span>Call +91 6205198245</span>
+                </a>
+
+                <a href="#quote" class="hero-brief-link">Or build inquiry brief</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="container">
+            <div class="hero-meta-bar">
+              <span>Wedding Planning · Décor · Catering · SFX &amp; Fireworks · Hospitality</span>
+              <span class="tabular-nums hero-meta-highlight">
+                Bazartand, Ramgarh Cantt · Serving Jharkhand, Bihar &amp; Delhi
+              </span>
+            </div>
+
+            <div class="hero-logo-wrap">
+              <span class="logo-lockup">
+                <img
+                  src="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+                  alt="Devents Official Logo"
+                  class="logo-img logo-img--hero"
+                />
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PORTFOLIO SECTION ==================== -->
+      <section id="portfolio" class="portfolio-section">
+        <div class="marquee-bar" aria-hidden="true">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>Wedding Planning</span>
+              <span class="dot-gold">·</span>
+              <span>Bespoke Floral Décor</span>
+              <span class="dot-purple">·</span>
+              <span>Cold Pyro &amp; SFX</span>
+              <span class="dot-gold">·</span>
+              <span>Aerial Fireworks</span>
+              <span class="dot-purple">·</span>
+              <span>Royal Catering &amp; Hospitality</span>
+              <span class="dot-gold">·</span>
+              <span>Milestone Birthdays</span>
+              <span class="dot-purple">·</span>
+              <span>Corporate Galas</span>
+              <span class="dot-gold">·</span>
+            </div>
+            <div class="marquee-group">
+              <span>Wedding Planning</span>
+              <span class="dot-gold">·</span>
+              <span>Bespoke Floral Décor</span>
+              <span class="dot-purple">·</span>
+              <span>Cold Pyro &amp; SFX</span>
+              <span class="dot-gold">·</span>
+              <span>Aerial Fireworks</span>
+              <span class="dot-purple">·</span>
+              <span>Royal Catering &amp; Hospitality</span>
+              <span class="dot-gold">·</span>
+              <span>Milestone Birthdays</span>
+              <span class="dot-purple">·</span>
+              <span>Corporate Galas</span>
+              <span class="dot-gold">·</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="portfolio-header">
+            <div>
+              <p class="kicker kicker--gold">Signature Productions</p>
+              <h2 class="section-heading text-balance">
+                Crafted spaces &amp; unforgettable nights across every milestone.
+              </h2>
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Filter portfolio by celebration type"
+              class="filter-tablist"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-category="All"
+                class="filter-tab is-active"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-category="Weddings &amp; Décor"
+                class="filter-tab"
+              >
+                Weddings &amp; Décor
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-category="Fireworks &amp; SFX"
+                class="filter-tab"
+              >
+                Fireworks &amp; SFX
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-category="Catering &amp; Hospitality"
+                class="filter-tab"
+              >
+                Catering &amp; Hospitality
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-category="Birthdays &amp; Galas"
+                class="filter-tab"
+              >
+                Birthdays &amp; Galas
+              </button>
+            </div>
+          </div>
+
+          <div class="portfolio-grid">
+            <!-- 01 -->
+            <article
+              class="portfolio-card portfolio-card--featured is-spanning reveal-on-scroll"
+              data-id="royal-mandap"
+              data-category="Weddings &amp; Décor"
+            >
+              <button
+                type="button"
+                aria-label="View Twilight Courtyard Mandap &amp; Baraat Welcome in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/hero_wedding_mandap_1796633815970.jpg"
+                  alt="Grand outdoor Indian wedding mandap at twilight with warm golden lighting and sparkler aisle"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">01 · Weddings &amp; Décor</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Twilight Courtyard Mandap &amp; Baraat Welcome</h3>
+                  <p class="portfolio-card-summary">
+                    Architectural four-pillar ivory silk mandap framed by crystal chandeliers, brass diyas, and synchronized golden cold-spark fountains along the ceremonial aisle.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Ranchi, Jharkhand</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">650 Guests</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 -->
+            <article
+              class="portfolio-card reveal-on-scroll"
+              data-id="velvet-orchid-stage"
+              data-category="Weddings &amp; Décor"
+            >
+              <button
+                type="button"
+                aria-label="View Royal Plum &amp; Gold Floral Reception Stage in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/event_wedding_decor_1796633815465.jpg"
+                  alt="Luxury wedding reception stage featuring royal purple velvet drapes, white orchids, yellow florals, and brass lanterns"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">02 · Weddings &amp; Décor</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Royal Plum &amp; Gold Floral Reception Stage</h3>
+                  <p class="portfolio-card-summary">
+                    Deep royal purple velvet draping paired with cascading white phalaenopsis orchids, saffron marigold clusters, and antique brushed-brass lanterns.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Ramgarh Cantonment, Jharkhand</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">450 Guests</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 -->
+            <article
+              class="portfolio-card reveal-on-scroll"
+              data-id="palace-pyro-finale"
+              data-category="Fireworks &amp; SFX"
+            >
+              <button
+                type="button"
+                aria-label="View Choreographed Aerial Fireworks &amp; Cold-Pyro Walkway in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/event_fireworks_sfx_1796633815638.jpg"
+                  alt="Synchronized golden aerial fireworks and cold-sparkle fountains illuminating a wedding courtyard at night"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">03 · Fireworks &amp; SFX</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Choreographed Aerial Fireworks &amp; Cold-Pyro Walkway</h3>
+                  <p class="portfolio-card-summary">
+                    Time-coded aerial chrysanthemum shells paired with 16 symmetrical smokeless cold-pyro fountains for the couple’s grand Jaimala entry.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Patna, Bihar</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">800 Guests</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 -->
+            <article
+              class="portfolio-card reveal-on-scroll"
+              data-id="candlelit-banquet"
+              data-category="Catering &amp; Hospitality"
+            >
+              <button
+                type="button"
+                aria-label="View Heritage Courtyard Banquet &amp; Royal Hospitality in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/event_catering_hospitality_1796633816379.jpg"
+                  alt="Candlelit wedding banquet table with floral runners, brass plates, and warm illuminated buffet arches"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">04 · Catering &amp; Hospitality</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Heritage Courtyard Banquet &amp; Royal Hospitality</h3>
+                  <p class="portfolio-card-summary">
+                    Long-table floral runners, brushed brass tableware, live artisanal chaat and tandoor counters, and dedicated guest concierge desks.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Jamshedpur, Jharkhand</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">500 Guests</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 -->
+            <article
+              class="portfolio-card reveal-on-scroll"
+              data-id="courtyard-milestone-soiree"
+              data-category="Birthdays &amp; Galas"
+            >
+              <button
+                type="button"
+                aria-label="View Golden Courtyard Milestone Birthday Soirée in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/event_birthday_celebration_1796633817996.jpg"
+                  alt="Evening milestone birthday courtyard party with sculpted floral arch, string lights, and purple garden accents"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">05 · Birthdays &amp; Galas</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Golden Courtyard Milestone Birthday Soirée</h3>
+                  <p class="portfolio-card-summary">
+                    Sculpted cream and saffron floral arch, warm bistro canopies, violet botanical uplighting, and tailored acoustic lounge seating.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Bokaro &amp; Dhanbad, Jharkhand</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">180 Guests</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 06 -->
+            <article
+              class="portfolio-card reveal-on-scroll"
+              data-id="corporate-gala-production"
+              data-category="Birthdays &amp; Galas"
+            >
+              <button
+                type="button"
+                aria-label="View Architectural Gold Stage &amp; Annual Awards Gala in full screen"
+                class="portfolio-media-btn"
+              >
+                <img
+                  src="./assets/images/event_corporate_gala_1796633817072.jpg"
+                  alt="Upscale corporate awards gala hall with geometric gold stage, purple uplighting, and crisp round banquet tables"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="portfolio-media-scrim"></div>
+                <div class="portfolio-media-overlay">
+                  <span class="portfolio-media-code">06 · Birthdays &amp; Galas</span>
+                  <span class="portfolio-media-inspect">
+                    <span>Inspect</span>
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+              <div class="portfolio-meta">
+                <div class="portfolio-meta-text">
+                  <h3 class="portfolio-card-title">Architectural Gold Stage &amp; Annual Awards Gala</h3>
+                  <p class="portfolio-card-summary">
+                    Custom geometric brushed-gold stage backdrop, calibrated plum and amber theatrical lighting, full AV rigging, and plated gala dining.
+                  </p>
+                </div>
+                <div class="portfolio-card-specs tabular-nums">
+                  <span>Delhi NCR</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="portfolio-card-scale">350 Guests</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="portfolio-cta-strip">
+            <div>
+              <h3>Every celebration is bespoke — no rigid templates or fixed packages.</h3>
+              <p>Share your venue, guest count, and vision for a tailored proposal.</p>
+            </div>
+            <button
+              type="button"
+              data-quote-service="Wedding Planning &amp; Décor"
+              class="btn btn-gold btn-gold--sm"
+            >
+              <span>Get a Custom Quote</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Lightbox Modal -->
+        <div
+          id="portfolio-lightbox"
+          class="lightbox-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="lightbox-title"
+          hidden
+        >
+          <div class="lightbox-dialog">
+            <div class="lightbox-top">
+              <span id="lightbox-kicker" class="lightbox-kicker"></span>
+              <button
+                type="button"
+                id="lightbox-close-btn"
+                class="lightbox-close"
+                aria-label="Close lightbox"
+              >
+                <svg class="icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="lightbox-stage">
+              <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+              <button
+                type="button"
+                id="lightbox-prev-btn"
+                class="lightbox-nav-btn lightbox-nav-btn--prev"
+                aria-label="Previous photo"
+              >
+                <svg class="icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="lightbox-next-btn"
+                class="lightbox-nav-btn lightbox-nav-btn--next"
+                aria-label="Next photo"
+              >
+                <svg class="icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="lightbox-bottom">
+              <div>
+                <h3 id="lightbox-title" class="lightbox-title"></h3>
+                <p id="lightbox-summary" class="lightbox-summary"></p>
+              </div>
+              <a
+                id="lightbox-wa-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold btn-gold--sm"
+              >
+                <span>Quote Similar Setup</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION ==================== -->
+      <section id="about" class="about-section">
+        <div class="container about-grid">
+          <div class="about-photo-col reveal-on-scroll">
+            <div class="about-photo-frame">
+              <img
+                src="./assets/images/event_wedding_decor_1796633815465.jpg"
+                alt="Luxury wedding reception stage featuring royal purple velvet drapes, white orchids, yellow florals, and brass lanterns"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="about-photo-scrim"></div>
+              <div class="about-photo-overlay">
+                <span class="logo-lockup">
+                  <img
+                    src="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+                    alt="Devents Official Logo"
+                    class="logo-img logo-img--md"
+                  />
+                </span>
+                <div class="about-photo-meta">
+                  <div>
+                    <p class="about-photo-label">Studio &amp; Production Base</p>
+                    <p class="about-photo-city">Bazartand, Ramgarh Cantonment</p>
+                  </div>
+                  <span class="about-photo-pin tabular-nums">PIN 829122</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy-col reveal-on-scroll">
+            <div>
+              <div class="about-badge">
+                <span class="about-badge-label">About</span>
+                <span class="logo-lockup">
+                  <img
+                    src="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+                    alt="Devents Official Logo"
+                    class="logo-img logo-img--sm"
+                  />
+                </span>
+              </div>
+
+              <h2 class="about-heading text-balance">
+                Thoughtful wedding direction &amp; seamless hospitality, built around your family.
+              </h2>
+
+              <div class="about-paragraphs">
+                <p>
+                  Headquartered in Bazartand, Ramgarh Cantonment, Devents is a complete wedding and event planning studio trusted by families and corporate hosts aged 25 to 35 who want celebrations that feel deeply personal, warm, and unhurried.
+                </p>
+                <p>
+                  From intimate ring ceremonies and milestone birthdays to multi-day heritage weddings with choreographed fireworks, cold-pyro SFX, custom floral architecture, and royal catering, our in-house production team manages every detail under one roof across Jharkhand, Bihar, and Delhi NCR.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-metrics">
+              <div>
+                <p class="metric-value tabular-nums">180+</p>
+                <p class="metric-label">Weddings &amp; Galas Produced</p>
+              </div>
+              <div>
+                <p class="metric-value metric-value--purple tabular-nums">9 Cities</p>
+                <p class="metric-label">Jharkhand, Bihar &amp; Delhi NCR</p>
+              </div>
+              <div class="metric-item--span">
+                <p class="metric-value tabular-nums">100%</p>
+                <p class="metric-label">Bespoke Custom Quotations</p>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a
+                href="https://wa.me/916205198245?text=Hello%20Devents%2C%20I%20would%20like%20to%20get%20a%20custom%20quote%20for%20an%20upcoming%20event."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                <span>Get a Custom Quote</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+
+              <a href="#quote" class="btn btn-outline-dark">Start Inquiry Form</a>
+
+              <a href="tel:+916205198245" class="about-phone-link">
+                <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+                <span>+91 6205198245</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section id="services" class="services-section">
+        <div class="container">
+          <div class="services-hero-grid reveal-on-scroll">
+            <div class="services-hero-left">
+              <p class="kicker kicker--soft-purple">Full-Spectrum Event Craft</p>
+              <h2 class="services-monument">
+                Celebrate.
+                <br />
+                <span class="services-monument-gold">In Full</span>
+                <br />
+                <span class="services-monument-serif">Splendour.</span>
+              </h2>
+            </div>
+
+            <div class="services-hero-right">
+              <p class="services-hero-copy">
+                Every venue, guest list, and ritual carries its own rhythm. Rather than forcing rigid packages or flat price tiers, we design every wedding, firework display, birthday, and corporate gala around a tailored proposal.
+              </p>
+              <button
+                type="button"
+                data-quote-service="Complete Event Planning"
+                class="btn btn-gold"
+              >
+                <span>Get a Custom Quote</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="services-index-wrap">
+            <div class="services-index-header">
+              <h3 class="services-index-title">01 — 09 · Disciplines We Deliver</h3>
+              <p class="services-index-hint">
+                Select any discipline to explore scope or request a custom quote
+              </p>
+            </div>
+
+            <div class="services-accordion">
+              <!-- 01 -->
+              <div class="service-row is-open" data-service-number="01">
+                <button type="button" class="service-trigger" aria-expanded="true">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">01</span>
+                    <span class="service-title">Wedding Planning</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">End-to-End Choreography</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel">
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Complete multi-day orchestration from Roka and Haldi to Sangeet, Baraat, and Reception—aligned to your family traditions, timelines, and venues.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Venue Scouting</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Vendor Management</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Ritual Timelines</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Show Calling</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Wedding Planning">
+                      <span>Get a Custom Quote for Wedding Planning</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 02 -->
+              <div class="service-row" data-service-number="02">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">02</span>
+                    <span class="service-title">Wedding Décor</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Floral &amp; Architectural Scenography</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Custom mandaps, velvet and silk drapery, fresh floral installations, brass accents, and mood-lit lounge zones designed fresh for every celebration.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Custom Mandaps</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Floral Installations</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Stage Architecture</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Table Styling</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Wedding Décor">
+                      <span>Get a Custom Quote for Wedding Décor</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 03 -->
+              <div class="service-row" data-service-number="03">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">03</span>
+                    <span class="service-title">Catering</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Curated Regional &amp; Global Menus</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Refined multi-cuisine menus blending authentic Jharkhandi, Bihari, and North Indian royal feasts with live counters and attentive table service.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Custom Menu Design</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Live Artisanal Counters</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Hygienic Kitchen Ops</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Seated Banquet Service</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Catering">
+                      <span>Get a Custom Quote for Catering</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 04 -->
+              <div class="service-row" data-service-number="04">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">04</span>
+                    <span class="service-title">SFX &amp; Cold Pyro</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Atmospheric Special Effects</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Indoor-safe smokeless cold sparklers, low-lying dry-ice clouds for first dances, CO2 jets, and confetti bursts synchronized to music cues.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Cold Spark Fountains</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Dry Ice Clouds</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Confetti &amp; CO2 Cannons</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Synchronized Cueing</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="SFX &amp; Cold Pyro">
+                      <span>Get a Custom Quote for SFX &amp; Cold Pyro</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 05 -->
+              <div class="service-row" data-service-number="05">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">05</span>
+                    <span class="service-title">Fireworks</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Licensed Sky Pyrotechnics</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      High-altitude aerial shells, colour-matched gold and violet sky bursts, and perimeter fireworks displays managed by trained safety technicians.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Aerial Display Design</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Baraat Pyro Entry</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Safety Perimeters</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Venue Clearances</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Fireworks">
+                      <span>Get a Custom Quote for Fireworks</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 06 -->
+              <div class="service-row" data-service-number="06">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">06</span>
+                    <span class="service-title">Hospitality</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Guest Concierge &amp; Logistics</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Warm hotel check-ins, airport and station transfers, welcome hampers, shadow teams for elders, and seamless RSVPs so hosts can simply celebrate.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Hotel &amp; Room Blocks</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Fleet Transfers</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Welcome Hampers</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>24/7 Guest Desk</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Hospitality">
+                      <span>Get a Custom Quote for Hospitality</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 07 -->
+              <div class="service-row" data-service-number="07">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">07</span>
+                    <span class="service-title">Event Production</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Sound, Light &amp; Stage Rigging</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Concert-grade line-array audio, intelligent moving-head lighting, LED walls, trussing, and weather-proof pandal engineering built for scale.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Truss &amp; Stage Build</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Intelligent Lighting</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Line-Array Audio</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>LED &amp; AV Direction</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Event Production">
+                      <span>Get a Custom Quote for Event Production</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 08 -->
+              <div class="service-row" data-service-number="08">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">08</span>
+                    <span class="service-title">Birthday Events</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Milestone &amp; Theme Soirées</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      From first birthdays to 25th, 30th, and 50th evening soirées—thoughtful themes, floral photo backdrops, interactive entertainment, and dessert bars.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Bespoke Theme Design</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Lounge &amp; Photo Zones</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Live Music &amp; DJs</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Custom Cake &amp; Bar Styling</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Birthday Events">
+                      <span>Get a Custom Quote for Birthday Events</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 09 -->
+              <div class="service-row" data-service-number="09">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="service-trigger-left">
+                    <span class="service-num tabular-nums">09</span>
+                    <span class="service-title">Corporate &amp; Social Events</span>
+                  </span>
+                  <span class="service-trigger-right">
+                    <span class="service-short-tag">Galas, Launches &amp; Anniversaries</span>
+                    <span class="service-toggle-box">
+                      <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      <svg class="icon icon-minus" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <div class="service-panel" hidden>
+                  <div class="service-panel-copy">
+                    <p class="service-desc">
+                      Executive summits, annual awards nights, dealer meets, anniversaries, and private family celebrations delivered with crisp timing and polish.
+                    </p>
+                    <div class="service-deliverables">
+                      <span>Brand Stage Design</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>AV &amp; Keynote Support</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Gala Dinners</span><span class="service-sep" aria-hidden="true">·</span>
+                      <span>Private Anniversaries</span>
+                    </div>
+                  </div>
+                  <div class="service-panel-cta">
+                    <button type="button" class="btn-service-quote" data-quote-service="Corporate &amp; Social Events">
+                      <span>Get a Custom Quote for Corporate &amp; Social Events</span>
+                      <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="philosophy-wrap">
+            <p class="kicker kicker--soft-purple">Our Guiding Philosophy</p>
+            <div class="philosophy-grid">
+              <div class="philosophy-card reveal-on-scroll">
+                <span class="philosophy-idx tabular-nums">01</span>
+                <h3 class="philosophy-title">Architectural Warmth</h3>
+                <p class="philosophy-text">
+                  Every mandap, stage, and table is composed around proportion, candlelight, and tactile materials—never off-the-shelf clutter.
+                </p>
+              </div>
+              <div class="philosophy-card reveal-on-scroll">
+                <span class="philosophy-idx tabular-nums">02</span>
+                <h3 class="philosophy-title">Graceful Hospitality</h3>
+                <p class="philosophy-text">
+                  Your guests experience effortless arrival, warm guidance, and unhurried comfort from airport pickup to the final Vidaai.
+                </p>
+              </div>
+              <div class="philosophy-card reveal-on-scroll">
+                <span class="philosophy-idx tabular-nums">03</span>
+                <h3 class="philosophy-title">Synchronized Spectacle</h3>
+                <p class="philosophy-text">
+                  From quiet pheras to thunderous golden fireworks and precision SFX, every emotional peak lands right on cue.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS SECTION ==================== -->
+      <section id="testimonials" class="testimonials-section">
+        <div class="container">
+          <div class="testimonials-header">
+            <div class="testimonials-title-col">
+              <p class="kicker kicker--purple">Client Stories &amp; Reviews</p>
+              <h2 class="section-heading text-balance">
+                Trusted by families &amp; hosts across Eastern &amp; Northern India.
+              </h2>
+            </div>
+
+            <div class="testimonials-rating-col">
+              <div>
+                <div class="rating-score tabular-nums">
+                  <span class="rating-number">5.00</span>
+                  <span class="rating-denom">/ 5</span>
+                </div>
+                <div class="rating-stars" aria-label="Rated 5 out of 5">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="rating-divider"></div>
+
+              <div class="rating-summary">
+                <p class="rating-summary-title tabular-nums">180+ Verified Celebrations</p>
+                <p class="rating-summary-sub">Weddings · Fireworks &amp; SFX · Birthdays · Corporate</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="spotlight-grid">
+            <div class="spotlight-quote-col">
+              <blockquote id="spotlight-quote" class="spotlight-quote text-balance">
+                “We wanted our Sangeet and courtyard mandap to feel intimate yet grand for 600 guests. Devents took over every vendor, hotel check-in, and floral cue so both families could actually enjoy the night.”
+              </blockquote>
+            </div>
+
+            <div class="spotlight-meta-col">
+              <div>
+                <p id="spotlight-name" class="spotlight-author">Ananya &amp; Siddharth Verma</p>
+                <p id="spotlight-event" class="spotlight-event">Three-Day Destination Wedding · Ranchi</p>
+                <p id="spotlight-outcome" class="spotlight-outcome">
+                  Outcome: 600 guests hosted across 4 ceremonies with zero schedule delays
+                </p>
+              </div>
+
+              <div class="spotlight-controls">
+                <button
+                  type="button"
+                  id="review-prev-btn"
+                  class="spotlight-nav-btn"
+                  aria-label="Previous client review"
+                >
+                  <svg class="icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button
+                  type="button"
+                  id="review-next-btn"
+                  class="spotlight-nav-btn"
+                  aria-label="Next client review"
+                >
+                  <svg class="icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+                <span id="spotlight-counter" class="spotlight-counter tabular-nums">01 / 06</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-cards-grid">
+            <button type="button" class="story-card is-selected" data-index="0">
+              <p class="story-card-kicker">Three-Day Destination Wedding · Ranchi</p>
+              <p class="story-card-quote">
+                “We wanted our Sangeet and courtyard mandap to feel intimate yet grand for 600 guests. Devents took over every vendor, hotel check-in, and floral cue so both families could actually enjoy the night.”
+              </p>
+              <p class="story-card-name">Ananya &amp; Siddharth Verma</p>
+            </button>
+
+            <button type="button" class="story-card" data-index="1">
+              <p class="story-card-kicker">Jaimala Fireworks &amp; SFX Production · Ramgarh Cantonment</p>
+              <p class="story-card-quote">
+                “The cold-pyro walkway and aerial gold fireworks timed to our daughter’s entry left every relative speechless. Their Ramgarh team handled safety, sound, and stage cues seamlessly.”
+              </p>
+              <p class="story-card-name">Raghavendra Prasad</p>
+            </button>
+
+            <button type="button" class="story-card" data-index="2">
+              <p class="story-card-kicker">Wedding Décor &amp; Royal Catering · Jamshedpur</p>
+              <p class="story-card-quote">
+                “From the royal plum velvet reception backdrop to the candlelit banquet and live chaat stations, guests are still talking about the warmth of the food and service.”
+              </p>
+              <p class="story-card-name">Meera &amp; Kabir Singhania</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== LOCATIONS SECTION ==================== -->
+      <section id="locations" class="locations-section">
+        <div class="container">
+          <div class="locations-header">
+            <div class="locations-header-left">
+              <p class="kicker kicker--gold">Locations We Serve</p>
+              <h2 class="section-heading text-balance">
+                Rooted in Ramgarh Cantonment. Travelling across Jharkhand, Bihar &amp; Delhi NCR.
+              </h2>
+            </div>
+
+            <div class="locations-header-right">
+              <p class="locations-subcopy">
+                Our registered operations hub at Bazartand, Ramgarh Cantt dispatches full décor, fireworks, catering, and hospitality teams across nine major celebration hubs.
+              </p>
+            </div>
+          </div>
+
+          <div class="locations-layout">
+            <div class="locations-left">
+              <div class="city-grid">
+                <button type="button" class="city-btn is-active" data-city="Ramgarh Cantonment">
+                  <p class="city-btn-region">Jharkhand · Headquarters</p>
+                  <p class="city-btn-name">Ramgarh Cantonment</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Ranchi">
+                  <p class="city-btn-region">Jharkhand</p>
+                  <p class="city-btn-name">Ranchi</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Jamshedpur">
+                  <p class="city-btn-region">Jharkhand</p>
+                  <p class="city-btn-name">Jamshedpur</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Hazaribagh">
+                  <p class="city-btn-region">Jharkhand</p>
+                  <p class="city-btn-name">Hazaribagh</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Bokaro">
+                  <p class="city-btn-region">Jharkhand</p>
+                  <p class="city-btn-name">Bokaro</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Dhanbad">
+                  <p class="city-btn-region">Jharkhand</p>
+                  <p class="city-btn-name">Dhanbad</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Patna">
+                  <p class="city-btn-region">Bihar</p>
+                  <p class="city-btn-name">Patna</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Gaya">
+                  <p class="city-btn-region">Bihar</p>
+                  <p class="city-btn-name">Gaya</p>
+                </button>
+                <button type="button" class="city-btn" data-city="Delhi NCR">
+                  <p class="city-btn-region">National Capital Region</p>
+                  <p class="city-btn-name">Delhi NCR</p>
+                </button>
+              </div>
+
+              <div class="city-detail-panel">
+                <div>
+                  <div class="city-detail-kicker">
+                    <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span id="city-detail-kicker-text">Ramgarh Cantonment · Jharkhand · Headquarters</span>
+                  </div>
+                  <h3 id="city-detail-role" class="city-detail-role">
+                    Registered Studio &amp; Operations Base (Bazartand, 829122)
+                  </h3>
+                  <p id="city-detail-highlights" class="city-detail-highlights">
+                    Full-scale wedding planning, banquet styling, fireworks inventory &amp; production yard.
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  id="city-quote-btn"
+                  data-quote-city="Ramgarh Cantonment"
+                  class="btn btn-gold btn-gold--sm"
+                >
+                  <span id="city-quote-label">Quote in Ramgarh Cantonment</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="locations-right hq-card">
+              <div class="hq-card-header">
+                <p class="kicker kicker--soft-purple" style="margin-bottom: 0">Headquarters &amp; Studio</p>
+                <p class="hq-card-address">Bazartand, Ramgarh Cantonment, Jharkhand 829122</p>
+              </div>
+              <div class="hq-map-wrap">
+                <iframe
+                  title="Devents Office Location in Bazartand, Ramgarh Cantonment"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d513.8491517500336!2d85.5256235!3d23.6267933!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4f5620a675175%3A0x3b1b3dba31d4f9ee!2sDevents!5e1!3m2!1sen!2sin!4v1740047710842!5m2!1sen!2sin"
+                  class="hq-map-iframe"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== INQUIRY / QUOTE SECTION ==================== -->
+      <section id="quote" class="inquiry-section">
+        <div class="container inquiry-grid">
+          <div class="inquiry-left reveal-on-scroll">
+            <div>
+              <p class="kicker kicker--purple">Bespoke Proposals</p>
+              <h2 class="section-heading text-balance">Tell us about your celebration.</h2>
+              <p class="inquiry-copy">
+                We never lock you into fixed packages. Every wedding, fireworks showcase, birthday, and corporate evening receives a tailored quote built around your guest count and venue.
+              </p>
+            </div>
+
+            <div class="inquiry-cta-stack">
+              <a
+                id="direct-wa-link"
+                href="https://wa.me/916205198245?text=Hello%20Devents%2C%20I%20would%20like%20to%20get%20a%20custom%20quote%20for%20an%20upcoming%20event."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inquiry-btn-row inquiry-btn-row--wa"
+              >
+                <span class="inquiry-btn-left">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                  <span>Get a Custom Quote on WhatsApp</span>
+                </span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+
+              <a href="tel:+916205198245" class="inquiry-btn-row inquiry-btn-row--call">
+                <span class="inquiry-btn-left">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>Call +91 6205198245</span>
+                </span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inquiry-btn-row inquiry-btn-row--ig"
+              >
+                <span class="inquiry-btn-left">
+                  <svg class="icon" style="color: #5b21b6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  <span>Instagram · [ADD HANDLE]</span>
+                </span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+            </div>
+
+            <div class="inquiry-meta">
+              <div>
+                <p class="inquiry-meta-label">Address</p>
+                <p class="inquiry-meta-val">Bazartand, Ramgarh Cantonment, Jharkhand 829122</p>
+              </div>
+              <div class="inquiry-meta-cols">
+                <div>
+                  <p class="inquiry-meta-label">Email (Placeholder)</p>
+                  <p class="inquiry-meta-val">hello@devents.in</p>
+                </div>
+                <div>
+                  <p class="inquiry-meta-label">Hours (Placeholder)</p>
+                  <p class="inquiry-meta-val">Mon – Sun · 10:00 AM – 8:00 PM IST</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-right reveal-on-scroll">
+            <div class="quote-card">
+              <form id="quote-form" class="quote-form" novalidate>
+                <div class="quote-form-header">
+                  <h3>Request a Custom Quote</h3>
+                  <p>Share your date and location — we respond promptly with a personalized plan.</p>
+                </div>
+
+                <div id="quote-error" class="quote-error" role="alert" hidden></div>
+
+                <div class="form-row-2">
+                  <div>
+                    <label for="inquiry-name" class="form-label">Full Name *</label>
+                    <input
+                      id="inquiry-name"
+                      type="text"
+                      required
+                      placeholder="e.g., Aarav Singh"
+                      class="form-control"
+                    />
+                  </div>
+                  <div>
+                    <label for="inquiry-phone" class="form-label">Phone / WhatsApp *</label>
+                    <input
+                      id="inquiry-phone"
+                      type="tel"
+                      required
+                      placeholder="+91 98XXXXXXXX"
+                      class="form-control"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div>
+                    <label for="inquiry-service" class="form-label">Primary Service / Event</label>
+                    <select id="inquiry-service" class="form-control">
+                      <option value="Complete Event Planning">Complete Event Planning</option>
+                      <option value="Wedding Planning &amp; Décor">Wedding Planning &amp; Décor</option>
+                      <option value="Wedding Planning" selected>Wedding Planning</option>
+                      <option value="Wedding Décor">Wedding Décor</option>
+                      <option value="Catering">Catering</option>
+                      <option value="SFX &amp; Cold Pyro">SFX &amp; Cold Pyro</option>
+                      <option value="Fireworks">Fireworks</option>
+                      <option value="Hospitality">Hospitality</option>
+                      <option value="Event Production">Event Production</option>
+                      <option value="Birthday Events">Birthday Events</option>
+                      <option value="Corporate &amp; Social Events">Corporate &amp; Social Events</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="inquiry-city" class="form-label">Event City</label>
+                    <select id="inquiry-city" class="form-control">
+                      <option value="Ramgarh Cantonment" selected>Ramgarh Cantonment</option>
+                      <option value="Ranchi">Ranchi</option>
+                      <option value="Jamshedpur">Jamshedpur</option>
+                      <option value="Hazaribagh">Hazaribagh</option>
+                      <option value="Bokaro">Bokaro</option>
+                      <option value="Dhanbad">Dhanbad</option>
+                      <option value="Patna">Patna</option>
+                      <option value="Gaya">Gaya</option>
+                      <option value="Delhi NCR">Delhi NCR</option>
+                      <option value="Other Nearby City">Other Nearby City</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div>
+                    <label for="inquiry-date" class="form-label">Preferred Event Date</label>
+                    <input id="inquiry-date" type="date" class="form-control" />
+                  </div>
+
+                  <div>
+                    <label for="inquiry-guests" class="form-label">Estimated Guest Count</label>
+                    <select id="inquiry-guests" class="form-control">
+                      <option value="Under 150 Guests">Under 150 Guests</option>
+                      <option value="150 – 250 Guests">150 – 250 Guests</option>
+                      <option value="250 – 500 Guests" selected>250 – 500 Guests</option>
+                      <option value="500 – 800 Guests">500 – 800 Guests</option>
+                      <option value="800+ Guests">800+ Guests</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inquiry-notes" class="form-label">Celebration Details &amp; Requirements</label>
+                  <textarea
+                    id="inquiry-notes"
+                    rows="3"
+                    placeholder="Tell us about your venue, ceremony days, fireworks/SFX preferences, or catering style..."
+                    class="form-control"
+                  ></textarea>
+                </div>
+
+                <div class="form-footer-row">
+                  <button type="submit" class="btn btn-gold">
+                    <span>Get a Custom Quote</span>
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </button>
+                  <span class="form-disclaimer">No fixed packages · Custom proposals tailored per event</span>
+                </div>
+              </form>
+
+              <div id="quote-success" class="quote-success" hidden>
+                <div class="quote-success-icon">
+                  <svg class="icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 id="success-title">Custom quote request prepared.</h3>
+                <p>
+                  Thank you for sharing your celebration details for
+                  <strong id="success-service"></strong> in
+                  <strong id="success-city"></strong>. For the fastest response from our Ramgarh planning desk, send your brief straight to WhatsApp below or call us directly.
+                </p>
+                <div class="quote-success-actions">
+                  <a
+                    id="success-wa-link"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark"
+                  >
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                    <span>Send Brief via WhatsApp</span>
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <button type="button" id="edit-inquiry-btn" class="btn btn-outline-dark">
+                    Edit Inquiry Details
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <div class="footer-logo-wrap">
+              <span class="logo-lockup">
+                <img
+                  src="./assets/aistudio/Picsart_26-12-07_14-03-24-942_c2240b88.png"
+                  alt="Devents Official Logo"
+                  class="logo-img logo-img--lg"
+                />
+              </span>
+            </div>
+            <p class="footer-desc">
+              Complete wedding planning, bespoke floral décor, catering, SFX, fireworks, guest hospitality, birthdays, and corporate event production.
+            </p>
+            <div class="footer-badges">
+              <a
+                href="https://wa.me/916205198245?text=Hello%20Devents%2C%20I%20would%20like%20to%20get%20a%20custom%20quote%20for%20an%20upcoming%20event."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold btn-gold--sm"
+              >
+                <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                <span>WhatsApp Quote</span>
+              </a>
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-footer-ig"
+              >
+                <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <span>Instagram · [ADD HANDLE]</span>
+                <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-menu-col">
+            <p class="footer-col-title" style="color: #ffd700">Menu</p>
+            <ul class="footer-menu-list">
+              <li>
+                <a href="#portfolio" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>Portfolio</span><span class="rolling-link-clone" aria-hidden="true">Portfolio</span></span></span>
+                </a>
+              </li>
+              <li>
+                <a href="#about" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>About Devents</span><span class="rolling-link-clone" aria-hidden="true">About Devents</span></span></span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>Services</span><span class="rolling-link-clone" aria-hidden="true">Services</span></span></span>
+                </a>
+              </li>
+              <li>
+                <a href="#testimonials" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>Client Reviews</span><span class="rolling-link-clone" aria-hidden="true">Client Reviews</span></span></span>
+                </a>
+              </li>
+              <li>
+                <a href="#locations" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>Locations We Serve</span><span class="rolling-link-clone" aria-hidden="true">Locations We Serve</span></span></span>
+                </a>
+              </li>
+              <li>
+                <a href="#quote" class="group">
+                  <span class="rolling-link-text"><span class="rolling-link-inner"><span>Get a Custom Quote</span><span class="rolling-link-clone" aria-hidden="true">Get a Custom Quote</span></span></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <p class="footer-col-title" style="color: #c4b5fd">Contact &amp; Studio</p>
+            <div class="footer-contact-list">
+              <p>Bazartand, Ramgarh Cantonment, Jharkhand 829122</p>
+              <p>
+                <a href="tel:+916205198245" class="footer-phone-link">
+                  <svg class="icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+91 6205198245</span>
+                </a>
+              </p>
+              <p class="footer-muted">Email (Placeholder): hello@devents.in</p>
+              <p class="footer-muted">Working Hours (Placeholder): Mon – Sun · 10:00 AM – 8:00 PM IST</p>
+              <p class="footer-cities">
+                Serving Ramgarh, Ranchi, Jamshedpur, Hazaribagh, Bokaro, Dhanbad, Gaya, Patna &amp; Delhi NCR.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="footer-year">2026</span> Devents. All rights reserved.</p>
+          <p>Bazartand, Ramgarh Cantonment, Jharkhand 829122</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/main.js"></script>
   </body>
 </html>
